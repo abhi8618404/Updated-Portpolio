@@ -21,7 +21,7 @@ const Resume = () => {
 
         <div className="flex justify-center">
           <a
-            href="/pdf/Rohith_D.pdf"
+            href="https://drive.google.com/file/d/1kUBRY7GGMH5t6qAm5UqapZyjdB4h6vRe/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-6 py-3 rounded-xl font-semibold
